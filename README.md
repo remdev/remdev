@@ -20,8 +20,8 @@ I'm @remdev.
 
 #### 🔭 Latest releases I've contributed to
 
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15), today) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 - [remdev/HowToLiveBetter-RU](https://github.com/remdev/HowToLiveBetter-RU) ([v1.4.0](https://github.com/remdev/HowToLiveBetter-RU/releases/tag/v1.4.0), 1 day ago) - Практический гайд по жизни в России. Здоровье, деньги, работа, законы, семья и безопасность. 170 советов с источниками, оценкой затрат и пользы
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.14](https://github.com/openclaw/openclaw/releases/tag/v2026.12.14), 1 day ago) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ([v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0), 4 days ago) - The open-source app everyone uses to manage agents at work
 - [remdev/cursor-go-sdk](https://github.com/remdev/cursor-go-sdk) ([v0.0.3](https://github.com/remdev/cursor-go-sdk/releases/tag/v0.0.3), 6 months ago) - Unofficial community Go SDK for Cursor agents. Not affiliated with Cursor or Anysphere.
 - [remdev/go-activesync](https://github.com/remdev/go-activesync) ([v0.0.4](https://github.com/remdev/go-activesync/releases/tag/v0.0.4), 6 months ago) - Pure-Go client library for Microsoft Exchange ActiveSync (EAS) 14.1 — WBXML codec, Autodiscover, Provision, FolderSync, Sync and Ping commands with typed Email, Calendar, Contacts and Tasks models. Spec-first (TDD) against the MS-ASWBXML / MS-ASCMD / MS-ASHTTP open specifications.
