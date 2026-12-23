@@ -4,11 +4,11 @@ I'm @remdev.
 
 #### 👷 Check out what I'm currently working on
 
-- [remdev/HowToLiveBetter-RU](https://github.com/remdev/HowToLiveBetter-RU) - Практический гайд по жизни в России. Здоровье, деньги, работа, законы, семья и безопасность. 170 советов с источниками, оценкой затрат и пользы (2 days ago)
+- [remdev/HowToLiveBetter-RU](https://github.com/remdev/HowToLiveBetter-RU) - Практический гайд по жизни в России. Здоровье, деньги, работа, законы, семья и безопасность. 170 советов с источниками, оценкой затрат и пользы (3 days ago)
 - [remdev/skills](https://github.com/remdev/skills) (1 month ago)
 - [remdev/go-cml](https://github.com/remdev/go-cml) (2 months ago)
 - [remdev/cursor-go-sdk](https://github.com/remdev/cursor-go-sdk) - Unofficial community Go SDK for Cursor agents. Not affiliated with Cursor or Anysphere. (5 months ago)
-- [remdev/go-activesync](https://github.com/remdev/go-activesync) - Pure-Go client library for Microsoft Exchange ActiveSync (EAS) 14.1 — WBXML codec, Autodiscover, Provision, FolderSync, Sync and Ping commands with typed Email, Calendar, Contacts and Tasks models. Spec-first (TDD) against the MS-ASWBXML / MS-ASCMD / MS-ASHTTP open specifications. (6 months ago)
+- [remdev/go-activesync](https://github.com/remdev/go-activesync) - Pure-Go client library for Microsoft Exchange ActiveSync (EAS) 14.1 — WBXML codec, Autodiscover, Provision, FolderSync, Sync and Ping commands with typed Email, Calendar, Contacts and Tasks models. Spec-first (TDD) against the MS-ASWBXML / MS-ASCMD / MS-ASHTTP open specifications. (7 months ago)
 
 #### 🌱 My latest projects
 
@@ -20,11 +20,11 @@ I'm @remdev.
 
 #### 🔭 Latest releases I've contributed to
 
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.18](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18), today) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ([v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), today) - The open-source app everyone uses to manage agents at work
-- [remdev/HowToLiveBetter-RU](https://github.com/remdev/HowToLiveBetter-RU) ([v1.6.0](https://github.com/remdev/HowToLiveBetter-RU/releases/tag/v1.6.0), 2 days ago) - Практический гайд по жизни в России. Здоровье, деньги, работа, законы, семья и безопасность. 170 советов с источниками, оценкой затрат и пользы
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.18](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18), 1 day ago) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ([v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), 1 day ago) - The open-source app everyone uses to manage agents at work
+- [remdev/HowToLiveBetter-RU](https://github.com/remdev/HowToLiveBetter-RU) ([v1.6.0](https://github.com/remdev/HowToLiveBetter-RU/releases/tag/v1.6.0), 3 days ago) - Практический гайд по жизни в России. Здоровье, деньги, работа, законы, семья и безопасность. 170 советов с источниками, оценкой затрат и пользы
 - [remdev/cursor-go-sdk](https://github.com/remdev/cursor-go-sdk) ([v0.0.3](https://github.com/remdev/cursor-go-sdk/releases/tag/v0.0.3), 6 months ago) - Unofficial community Go SDK for Cursor agents. Not affiliated with Cursor or Anysphere.
-- [remdev/go-activesync](https://github.com/remdev/go-activesync) ([v0.0.4](https://github.com/remdev/go-activesync/releases/tag/v0.0.4), 6 months ago) - Pure-Go client library for Microsoft Exchange ActiveSync (EAS) 14.1 — WBXML codec, Autodiscover, Provision, FolderSync, Sync and Ping commands with typed Email, Calendar, Contacts and Tasks models. Spec-first (TDD) against the MS-ASWBXML / MS-ASCMD / MS-ASHTTP open specifications.
+- [remdev/go-activesync](https://github.com/remdev/go-activesync) ([v0.0.4](https://github.com/remdev/go-activesync/releases/tag/v0.0.4), 7 months ago) - Pure-Go client library for Microsoft Exchange ActiveSync (EAS) 14.1 — WBXML codec, Autodiscover, Provision, FolderSync, Sync and Ping commands with typed Email, Calendar, Contacts and Tasks models. Spec-first (TDD) against the MS-ASWBXML / MS-ASCMD / MS-ASHTTP open specifications.
 
 #### 🔨 Latest Pull Requests I published
 
