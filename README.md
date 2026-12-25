@@ -20,7 +20,7 @@ I'm @remdev.
 
 #### 🔭 Latest releases I've contributed to
 
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.24-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1), today) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.21](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21), today) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ([v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), 3 days ago) - The open-source app everyone uses to manage agents at work
 - [remdev/HowToLiveBetter-RU](https://github.com/remdev/HowToLiveBetter-RU) ([v1.6.0](https://github.com/remdev/HowToLiveBetter-RU/releases/tag/v1.6.0), 5 days ago) - Практический гайд по жизни в России. Здоровье, деньги, работа, законы, семья и безопасность. 170 советов с источниками, оценкой затрат и пользы
 - [remdev/cursor-go-sdk](https://github.com/remdev/cursor-go-sdk) ([v0.0.3](https://github.com/remdev/cursor-go-sdk/releases/tag/v0.0.3), 6 months ago) - Unofficial community Go SDK for Cursor agents. Not affiliated with Cursor or Anysphere.
